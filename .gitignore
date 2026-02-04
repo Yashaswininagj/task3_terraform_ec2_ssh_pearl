@@ -1,0 +1,23 @@
+# Terraform directories
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Terraform lock info (OPTIONAL – usually safe to keep)
+# Uncomment next line if mentor asked NOT to push it
+# .terraform.lock.hcl
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+
+# SSH private keys (VERY IMPORTANT)
+*.pem
+*.key
+
+# OS / Editor junk
+.DS_Store
+.vscode/
+.idea/
